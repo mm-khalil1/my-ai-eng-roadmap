@@ -30,11 +30,11 @@
 Why: your experience is research code and analysis. Teams expect Git, pull requests, tests and CI as habits.
 
 - **MUST**
-  - [ ] [The Missing Semester](https://github.com/ossu/computer-science#cs-tools) (shell, Git, debugging, tooling), ~24 h
+  - [x] [The Missing Semester](https://github.com/ossu/computer-science#cs-tools) (shell, Git, debugging, tooling), ~24 h
   - [ ] Environments: [Python venv tutorial](https://docs.python.org/3/tutorial/venv.html), then [uv](https://docs.astral.sh/uv/) (`pyproject.toml`, lock files), ~2 h
   - [ ] Tests: [pytest Get Started](https://docs.pytest.org/en/stable/getting-started.html), ~3 h
   - [ ] Lint and format: [ruff tutorial](https://docs.astral.sh/ruff/tutorial/), ~2 h
-  - [ ] [GitHub Skills: Introduction to GitHub](https://github.com/skills/introduction-to-github), the Review pull requests course on [GitHub Skills](https://learn.github.com/skills), and [Test with Actions](https://github.com/skills/test-with-actions) (CI), ~6 h
+  - [x] [GitHub Skills: Introduction to GitHub](https://github.com/skills/introduction-to-github), the Review pull requests course on [GitHub Skills](https://learn.github.com/skills), and [Test with Actions](https://github.com/skills/test-with-actions) (CI), ~6 h
 - **RECOMMENDED**
   - [ ] Practice on this repo: a GitHub Issue per task, a branch, a pull request that closes it, and CI running pytest and ruff before merge
 - **EXTRA**
